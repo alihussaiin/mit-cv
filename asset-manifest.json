@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/mit-cv/static/css/main.b070ef15.css",
+    "main.js": "/mit-cv/static/js/main.3abda002.js",
+    "static/js/453.471334f2.chunk.js": "/mit-cv/static/js/453.471334f2.chunk.js",
+    "static/media/portraet.jpg": "/mit-cv/static/media/portraet.af72abb4dd4677a3c9f5.jpg",
+    "static/media/blinker-latin-600-normal.woff2": "/mit-cv/static/media/blinker-latin-600-normal.54fdc8ea2cdbf3b68ef7.woff2",
+    "static/media/blinker-latin-700-normal.woff2": "/mit-cv/static/media/blinker-latin-700-normal.0a0286ffab43e5e61fc1.woff2",
+    "static/media/blinker-latin-400-normal.woff2": "/mit-cv/static/media/blinker-latin-400-normal.5ca413b79426644e06dc.woff2",
+    "index.html": "/mit-cv/index.html",
+    "main.b070ef15.css.map": "/mit-cv/static/css/main.b070ef15.css.map",
+    "main.3abda002.js.map": "/mit-cv/static/js/main.3abda002.js.map",
+    "453.471334f2.chunk.js.map": "/mit-cv/static/js/453.471334f2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b070ef15.css",
+    "static/js/main.3abda002.js"
+  ]
+}
