@@ -1,0 +1,44 @@
+@font-face {
+  font-family: "Blinker";
+  src: url("./fonts/blinker-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Blinker";
+  src: url("./fonts/blinker-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Blinker";
+  src: url("./fonts/blinker-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --petrol: #47636a;
+  --petrol-moerk: #2f484d;
+  --petrol-lys: #e3ebec;
+  --gul: #ffd166;
+  --tekst: #1c2b2e;
+  --tekst-svag: #55686c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--tekst);
+  font-family: "Blinker", "Segoe UI", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
